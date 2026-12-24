@@ -1,12 +1,12 @@
 <h2 align="center">Hey 👋 I'm FAIZIL I.</h2>
 
 <p align="center">
-  <img src="./banner.jpg" width="720" alt="FAIZIL I. Developer Desk Banner" />
+  <img src="./banner.gif" width="720" alt="FAIZIL I. Developer Desk Banner" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Developer+%7C+Building+Practical+Digital+Experiences;Full-Stack+Web+%E2%80%A2+Data+%26+ML+%E2%80%A2+AR%2FVR+Development" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Software+Developer;Building+Practical+Digital+Experiences;Web+%E2%80%A2+Data+%26+ML+%E2%80%A2+AR%2FVR+Development" alt="Typing SVG" />
   </a>
 </p>
 
