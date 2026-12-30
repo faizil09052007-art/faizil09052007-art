@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140">
+<style>text{font:14px monospace;fill:#38BDF8;text-anchor:middle}.r{animation:r linear infinite}@keyframes r{from{transform:translateY(-160px)}to{transform:translateY(150px)}}</style>
+<defs><g id="c0"><text y="0" opacity="0.1">0</text><text y="16" opacity="0.2">1</text><text y="32" opacity="0.3">{</text><text y="48" opacity="0.4">}</text><text y="64" opacity="0.5">;</text><text y="80" opacity="0.6">=</text><text y="96" opacity="0.7">+</text><text y="112" opacity="0.8">/</text><text y="128" opacity="0.9">0</text><text y="144" opacity="1.0">1</text></g><g id="c1"><text y="0" opacity="0.1">{</text><text y="16" opacity="0.2">}</text><text y="32" opacity="0.3">1</text><text y="48" opacity="0.4">0</text><text y="64" opacity="0.5">+</text><text y="80" opacity="0.6">*</text><text y="96" opacity="0.7">;</text><text y="112" opacity="0.8">/</text><text y="128" opacity="0.9">1</text><text y="144" opacity="1.0">0</text></g><g id="c2"><text y="0" opacity="0.1">1</text><text y="16" opacity="0.2">0</text><text y="32" opacity="0.3">=</text><text y="48" opacity="0.4">;</text><text y="64" opacity="0.5">}</text><text y="80" opacity="0.6">{</text><text y="96" opacity="0.7">0</text><text y="112" opacity="0.8">1</text><text y="128" opacity="0.9">*</text><text y="144" opacity="1.0">+</text></g><g id="c3"><text y="0" opacity="0.1">+</text><text y="16" opacity="0.2">/</text><text y="32" opacity="0.3">0</text><text y="48" opacity="0.4">1</text><text y="64" opacity="0.5">{</text><text y="80" opacity="0.6">1</text><text y="96" opacity="0.7">0</text><text y="112" opacity="0.8">}</text><text y="128" opacity="0.9">;</text><text y="144" opacity="1.0">=</text></g></defs>
+<rect width="900" height="140" fill="#0D1117"/>
+<g transform="translate(15 0)"><use href="#c0" class="r" style="animation-duration:2.5s;animation-delay:-0.0s"/></g>
+<g transform="translate(45 0)"><use href="#c1" class="r" style="animation-duration:4.6s;animation-delay:-3.9s"/></g>
+<g transform="translate(75 0)"><use href="#c2" class="r" style="animation-duration:3.4s;animation-delay:-2.7s"/></g>
+<g transform="translate(105 0)"><use href="#c3" class="r" style="animation-duration:5.5s;animation-delay:-1.5s"/></g>
+<g transform="translate(135 0)"><use href="#c0" class="r" style="animation-duration:4.3s;animation-delay:-0.3s"/></g>
+<g transform="translate(165 0)"><use href="#c1" class="r" style="animation-duration:3.1s;animation-delay:-4.2s"/></g>
+<g transform="translate(195 0)"><use href="#c2" class="r" style="animation-duration:5.2s;animation-delay:-3.0s"/></g>
+<g transform="translate(225 0)"><use href="#c3" class="r" style="animation-duration:4.0s;animation-delay:-1.8s"/></g>
+<g transform="translate(255 0)"><use href="#c0" class="r" style="animation-duration:2.8s;animation-delay:-0.6s"/></g>
+<g transform="translate(285 0)"><use href="#c1" class="r" style="animation-duration:4.9s;animation-delay:-4.5s"/></g>
+<g transform="translate(315 0)"><use href="#c2" class="r" style="animation-duration:3.7s;animation-delay:-3.3s"/></g>
+<g transform="translate(345 0)"><use href="#c3" class="r" style="animation-duration:2.5s;animation-delay:-2.1s"/></g>
+<g transform="translate(375 0)"><use href="#c0" class="r" style="animation-duration:4.6s;animation-delay:-0.9s"/></g>
+<g transform="translate(405 0)"><use href="#c1" class="r" style="animation-duration:3.4s;animation-delay:-4.8s"/></g>
+<g transform="translate(435 0)"><use href="#c2" class="r" style="animation-duration:5.5s;animation-delay:-3.6s"/></g>
+<g transform="translate(465 0)"><use href="#c3" class="r" style="animation-duration:4.3s;animation-delay:-2.4s"/></g>
+<g transform="translate(495 0)"><use href="#c0" class="r" style="animation-duration:3.1s;animation-delay:-1.2s"/></g>
+<g transform="translate(525 0)"><use href="#c1" class="r" style="animation-duration:5.2s;animation-delay:-0.0s"/></g>
+<g transform="translate(555 0)"><use href="#c2" class="r" style="animation-duration:4.0s;animation-delay:-3.9s"/></g>
+<g transform="translate(585 0)"><use href="#c3" class="r" style="animation-duration:2.8s;animation-delay:-2.7s"/></g>
+<g transform="translate(615 0)"><use href="#c0" class="r" style="animation-duration:4.9s;animation-delay:-1.5s"/></g>
+<g transform="translate(645 0)"><use href="#c1" class="r" style="animation-duration:3.7s;animation-delay:-0.3s"/></g>
+<g transform="translate(675 0)"><use href="#c2" class="r" style="animation-duration:2.5s;animation-delay:-4.2s"/></g>
+<g transform="translate(705 0)"><use href="#c3" class="r" style="animation-duration:4.6s;animation-delay:-3.0s"/></g>
+<g transform="translate(735 0)"><use href="#c0" class="r" style="animation-duration:3.4s;animation-delay:-1.8s"/></g>
+<g transform="translate(765 0)"><use href="#c1" class="r" style="animation-duration:5.5s;animation-delay:-0.6s"/></g>
+<g transform="translate(795 0)"><use href="#c2" class="r" style="animation-duration:4.3s;animation-delay:-4.5s"/></g>
+<g transform="translate(825 0)"><use href="#c3" class="r" style="animation-duration:3.1s;animation-delay:-3.3s"/></g>
+<g transform="translate(855 0)"><use href="#c0" class="r" style="animation-duration:5.2s;animation-delay:-2.1s"/></g>
+<g transform="translate(885 0)"><use href="#c1" class="r" style="animation-duration:4.0s;animation-delay:-0.9s"/></g>
+</svg>

@@ -1,4 +1,6 @@
-<h2 align="center">Hey 👋 I'm FAIZIL I.</h2>
+<p align="center"><img src="./code-rain.svg" width="100%" alt="" /></p>
+
+<h2 align="center">Hey 👋 I'm FAIZIL</h2>
 
 <p align="center">
   <img src="./banner.gif" width="720" alt="FAIZIL I. Developer Desk Banner" />
@@ -10,7 +12,7 @@
   </a>
 </p>
 
----
+<p align="center"><img src="./circuit.svg" width="100%" alt="" /></p>
 
 ### 📌 About Me
 
@@ -19,24 +21,39 @@
 - **Core Computer Science:** `OOP` · `DSA` · `DBMS` · `Computer Networks`
 - **Additional Skills:** `Responsive Web Development` · `UI/UX Fundamentals` · `Problem Solving` · `Team Collaboration`
 
----
+<p align="center"><img src="./circuit.svg" width="100%" alt="" /></p>
 
-### 📊 GitHub Stats & Activity
+<h2 align="center">📊 GitHub Stats & Activity</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=faizil09052007-art&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&disable_animations=true" height="170" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faizil09052007-art&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&disable_animations=true" height="170" alt="Most Used Languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=faizil09052007-art&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&disable_animations=true"
+    height="170"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=faizil09052007-art&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0&disable_animations=true"
+    height="170"
+    alt="Most Used Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=faizil09052007-art&theme=tokyonight&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
+  <img
+    src="https://streak-stats.demolab.com?user=faizil09052007-art&theme=tokyonight&hide_border=true&background=0D1117&stroke=1E293B&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"
+    alt="GitHub Streak Stats"
+  />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/faizil09052007-art" width="90%" alt="GitHub Contribution Graph" />
+  <img
+    src="https://ghchart.rshah.org/38BDF8/faizil09052007-art"
+    width="90%"
+    alt="GitHub Contribution Graph"
+  />
 </p>
 
----
+<p align="center"><img src="./circuit.svg" width="100%" alt="" /></p>
 
 ### 🛠️ Languages & Tools
 
@@ -67,7 +84,7 @@
 </p>
 <p align="center"><sub><code>Google Colab</code></sub></p>
 
----
+<p align="center"><img src="./circuit.svg" width="100%" alt="" /></p>
 
 ### 🔗 Connect with Me
 
@@ -86,7 +103,7 @@
   </a>
 </p>
 
----
+<p align="center"><img src="./circuit.svg" width="100%" alt="" /></p>
 
 ### Portfolio Details
 
@@ -103,3 +120,5 @@
 > - **VR Development – Unity**
 > - **GitHub Foundations**
 > - **MongoDB Certified Developer**
+
+<p align="center"><img src="./code-rain.svg" width="100%" alt="" /></p>
