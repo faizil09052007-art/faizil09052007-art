@@ -1,4 +1,4 @@
-<p align="center"><img src="./code-rain.svg" width="100%" alt="" /></p>
+
 
 <h2 align="center">Hey 👋 I'm FAIZIL</h2>
 
